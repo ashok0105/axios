@@ -1,0 +1,130 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Ashok kumar",
+      "age": 20,
+      "city": "Tirunelveli"
+    },
+    {
+      "id": "2",
+      "name": "Sasi kumar",
+      "age": 20,
+      "city": "Pollachi"
+    },
+    {
+      "id": "3",
+      "name": "Arulsankaran",
+      "age": 20,
+      "city": "Tirunelveli"
+    },
+    {
+      "id": "4",
+      "name": "Gowtham",
+      "age": 19,
+      "city": "Pollachi"
+    },
+    {
+      "id": "5",
+      "name": "Ashfar",
+      "age": 19,
+      "city": "Mettupalayam"
+    },
+    {
+      "id": "6",
+      "name": "Padmacharan",
+      "age": 18,
+      "city": "Anthiyur"
+    },
+    {
+      "id": "7",
+      "name": "Gokul",
+      "age": 19,
+      "city": "Tiruppur"
+    },
+    {
+      "id": "8",
+      "name": "Dinesh",
+      "age": 20,
+      "city": "Annur"
+    },
+    {
+      "id": "9",
+      "name": "Soundar Raj",
+      "age": 70,
+      "city": "Ponkalur"
+    },
+    {
+      "id": "10",
+      "name": "Madhavan",
+      "age": 8,
+      "city": "Kallakuruchi"
+    },
+    {
+      "id": "11",
+      "name": "KuralArasan",
+      "age": 2,
+      "city": "Salem"
+    },
+    {
+      "id": "12",
+      "name": "Janvi kapoor",
+      "age": 30,
+      "city": "Delhi"
+    },
+    {
+      "id": "13",
+      "name": "Murunal Thakur",
+      "age": 20,
+      "city": "vadaki"
+    },
+    {
+      "id": "14",
+      "name": "Sai pallavi",
+      "age": 25,
+      "city": "OOty"
+    },
+    {
+      "id": "15",
+      "name": "Malavika",
+      "age": 20,
+      "city": "Kerala"
+    },
+    {
+      "id": "16",
+      "name": "Tesla",
+      "age": 29,
+      "city": "Chennai"
+    },
+    {
+      "id": "17",
+      "name": "samu",
+      "age": 33,
+      "city": "Chennai"
+    },
+    {
+      "id": "18",
+      "name": "Scarlett johanson",
+      "age": 35,
+      "city": "UAE"
+    },
+    {
+      "id": "19",
+      "name": "Kayadu lohar",
+      "age": 29,
+      "city": "Andhara pradesh"
+    },
+    {
+      "id": "20",
+      "name": "Elizebeth olsen",
+      "age": 40,
+      "city": "America"
+    },
+    {
+      "name": "Janvi kapoor",
+      "age": "20",
+      "city": "Tirunelveli",
+      "id": "edff"
+    }
+  ]
+}
